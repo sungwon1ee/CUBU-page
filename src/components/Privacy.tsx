@@ -91,7 +91,7 @@ const BODY: Record<Lang, ReactNode> = {
       <p>
         동의한 경우 튜토리얼 단계, 스캔 시도와 결과, 티켓 잔액이 0이 된 시점, 상점 방문과 구매 결과, 놀러 가기 사용(창 열기, 방문 방식과 실패 이유,
         구경한 시간, 초대 링크 만들기·보내기, 하트와 방명록 남기기)을 별도의 무작위 분석 ID로 수집합니다. 통계에 사진, 위치, Apple 계정 정보가 포함되지 않습니다. 운영상
-        중계 서버는 요청 제한과 비용 관리를 위해 설치 ID, IP 주소 및 서비스 처리 기록을 사용합니다. 사용량 제한용 읽기 기록과 작업 기록은 짧은 기간
+        중계 서버는 요청 제한과 비용 관리를 위해 설치 ID, IP 주소 및 서비스 처리 기록을 사용합니다. 어느 앱 버전을 쓰는지 세기 위해 설치 ID별로 날짜와 앱 빌드 번호를 90일 동안 보관합니다. 사용량 제한용 읽기 기록과 작업 기록은 짧은 기간
         보관하며, 비용 및 거래 기록은 운영과 정산에 필요한 기간 동안 보관합니다. 사용 통계는 최대 90일 동안 집계에 사용합니다.
       </p>
 
@@ -165,7 +165,7 @@ const BODY: Record<Lang, ReactNode> = {
         If you agree, tutorial steps, scan attempts and results, the moment your ticket balance reaches 0, shop visits and purchase results, and use of
         Visit (opening it, how you visited and why it failed, time spent looking around, creating and sending invite links, leaving hearts and guestbook lines) are collected under a
         separate random analytics ID. Statistics never include photos, location or Apple Account information. To run the service, the relay server
-        uses install IDs, IP addresses and processing records for rate limiting and cost control. Read records for rate limits and job records are
+        uses install IDs, IP addresses and processing records for rate limiting and cost control. To count which app versions are in use, it keeps the date and the app build number per install ID for 90 days. Read records for rate limits and job records are
         kept for a short time; cost and transaction records are kept as long as needed for operations and accounting. Usage statistics are used in
         aggregates for up to 90 days.
       </p>
@@ -222,7 +222,7 @@ const BODY: Record<Lang, ReactNode> = {
       <h2>利用統計と運営記録</h2>
       <p>
         同意した場合、チュートリアルの段階、スキャンの試行と結果、チケット残高が0になった時点、ショップの訪問と購入結果、遊びに行くの利用（画面を開く、訪問の方法と失敗の理由、見て回った時間、招待リンクの作成・送信、ハートとゲストブックを残すこと）を、別のランダムな分析IDで収集します。統計に写真、位置情報、Apple
-        Accountの情報は含まれません。運営上、中継サーバーはリクエスト制限と費用管理のためにインストールID、IPアドレス、処理記録を使います。利用制限のための読み取り記録とジョブ記録は短期間保管し、費用と取引の記録は運営と精算に必要な期間保管します。利用統計は最大90日間集計に使います。
+        Accountの情報は含まれません。運営上、中継サーバーはリクエスト制限と費用管理のためにインストールID、IPアドレス、処理記録を使います。使われているアプリのバージョンを数えるため、インストールIDごとに日付とアプリのビルド番号を90日間保管します。利用制限のための読み取り記録とジョブ記録は短期間保管し、費用と取引の記録は運営と精算に必要な期間保管します。利用統計は最大90日間集計に使います。
       </p>
 
       <h2>同意の撤回と削除の依頼</h2>
@@ -296,7 +296,7 @@ const BODY: Record<Lang, ReactNode> = {
         que tu saldo de tickets llega a 0, las visitas a la tienda y los resultados de compra, y el uso de Visitar (abrirlo, cómo visitaste y por qué
         falló, el tiempo que pasaste mirando, crear y enviar enlaces de invitación, dejar corazones y líneas en el libro de visitas). Las estadísticas nunca incluyen fotos, ubicación ni datos de tu
         cuenta de Apple. Para operar el servicio, el servidor intermediario usa ID de instalación, direcciones IP y registros de procesamiento para
-        limitar peticiones y controlar costes. Los registros de lectura para los límites de uso y los registros de trabajos se guardan poco tiempo; los
+        limitar peticiones y controlar costes. Para contar qué versiones de la app se usan, guarda durante 90 días la fecha y el número de compilación de la app por ID de instalación. Los registros de lectura para los límites de uso y los registros de trabajos se guardan poco tiempo; los
         registros de costes y transacciones se guardan el tiempo necesario para la operación y la contabilidad. Las estadísticas de uso se agregan
         durante un máximo de 90 días.
       </p>
